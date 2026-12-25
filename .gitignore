@@ -1,0 +1,17 @@
+# Publish only the formalization and its supporting files.
+/*
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/.github/
+!/docs/
+!/proof_formalization/
+
+# Keep CI and top-level documentation explicit.
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/lean.yml
+/docs/*
+!/docs/PUBLISHING.md
+!/docs/VALIDATION.md
